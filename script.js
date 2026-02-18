@@ -1,5 +1,5 @@
 /**
- * Pharaoh's Fortune Logic - 5 Reels, 20 Paylines
+ * Nebuaris: Vault of the Solar Scarab - 5 Reels, 20 Paylines
  */
 
 const SYMBOLS = [

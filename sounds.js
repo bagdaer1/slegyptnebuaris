@@ -1,4 +1,4 @@
-// Sound Effects for Pharaoh's Fortune - Ancient Egyptian Theme
+// Sound Effects for Nebuaris: Vault of the Solar Scarab
 class SlotSounds {
     constructor() {
         this.audioContext = new (window.AudioContext || window.webkitAudioContext)();
